@@ -10,11 +10,7 @@
 *.ear
 
 # Logs
-*.log
-logs/
 
-# SQLite database files
-data/*.db
 
 # IDE files
 /.idea/
